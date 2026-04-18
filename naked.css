@@ -1,0 +1,111 @@
+/* logo top right */
+.logo-link {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+}
+
+.logo-link img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.page-intro {
+  padding: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+.cake-options {
+    padding: 15px;
+  }
+  
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+  
+  .cake-item {
+    height: 100px;
+    border-radius: 15px;
+    background: #eee;
+    cursor: pointer;
+    position: relative;
+  }
+  
+  .cake-item.active {
+    outline: 2px solid #d4a373;
+  }
+  
+  /* Flavor buttons */
+  .flavors {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  
+  .flavor {
+    padding: 8px 12px;
+    border-radius: 15px;
+    background: white;
+    cursor: pointer;
+  }
+  
+  .flavor.active {
+    background: #f8bbd0;
+  }
+  
+  /* Add button */
+  .add-btn {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    background: #d4a373;
+    color: white;
+    border: none;
+    border-radius: 10px;
+  }
+  
+  /* Order box */
+  .order-box {
+    padding: 15px;
+    background: #fff;
+    margin: 15px;
+    border-radius: 20px;
+  }
+  
+  .checkout {
+    width: 100%;
+    margin-top: 10px;
+    padding: 12px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 10px;
+  }
+  .cake-item {
+    padding: 10px;
+    background: white;
+    border-radius: 15px;
+    text-align: center;
+  }
+  
+  .cake-item .img {
+    height: 60px;
+    border-radius: 10px;
+    background: #ddd;
+    margin-bottom: 8px;
+  }
+  
+  .cake-item p {
+    font-size: 14px;
+    margin: 5px 0;
+  }
+  
+  .cake-item span {
+    font-size: 13px;
+    color: #666;
+  }

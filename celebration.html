@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Celebration Cakes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP -->
+<div class="top-bar">
+  <span onclick="goTo('cakes.html')">←</span>
+  <h2>Celebration Cakes</h2>
+</div>
+<div class="page-intro"> <a href="index.html" class="logo-link">
+    <img src="logo.png" alt="IstyCakes Logo">
+  </a></div> <br>
+
+
+<div class="page-intro">Build your perfect cake 🎂</div>
+
+<!-- FLAVORS -->
+<section class="section">
+  <h3>Choose Flavors</h3>
+  <div class="flavor-row">
+    <div class="flavor">Vanilla</div>
+    <div class="flavor">Chocolate</div>
+    <div class="flavor">Red Velvet</div>
+  </div>
+</section> <br><br>
+
+<!-- CAKE TYPE -->
+<section class="section">
+  <h3>Choose Cake Type</h3>
+  <div class="type-grid">
+    <div class="type-card" data-type="foil">🎁 Frosted Foil</div> <br>
+    <div class="type-card" data-type="bento">🎂 Bento Cake</div> <br>
+    <div class="type-card" data-type="celebration">🎉 Celebration</div> <br>
+  </div>
+</section>
+
+<!-- OPTIONS (DYNAMIC) -->
+<p><b>Pick the variation of the cake you want</b></p> <br>
+<section class="section" id="options"></section> <br> <br>
+
+<!-- QUANTITY -->
+<section class="section">
+  <h3>Quantity</h3>
+  <div class="quantity">
+    <button onclick="changeQty(-1)">-</button>
+    <span id="qty">1</span>
+    <button onclick="changeQty(1)">+</button>
+  </div>
+</section>
+
+<!-- PREVIEW -->
+<section class="section preview-box">
+  <p id="previewText">Nothing selected</p>
+  <h3 id="previewPrice">₦0</h3>
+  <button class="add-btn" onclick="addToOrder()">Add to Order</button>
+</section>
+
+<!-- ORDER -->
+<section class="order-box">
+  <h3>🧾 Your Order</h3>
+  <div id="orderList"></div>
+  <p id="total">₦0</p>
+  <button class="checkout" onclick="checkout()">Checkout 💬</button>
+</section>
+
+<script src="celebration.js"></script>
+</body>
+</html>

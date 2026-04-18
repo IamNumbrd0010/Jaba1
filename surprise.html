@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Surprise Packages</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP -->
+<div class="top-bar">
+  <span onclick="goTo('index.html')">←</span>
+  <h2>Surprises 🎁</h2>
+</div>
+<div class="page-intro">><a href="index.html" class="logo-link">
+    <img src="logo.png" alt="Logo">
+  </a></div>
+
+<div class="page-intro">
+  Create something unforgettable ✨
+</div>
+
+<!-- OCCASION -->
+<section class="section">
+  <h3>What’s the occasion?</h3> <br><br>
+
+  <!-- <div class="type-grid">
+    <div class="type-card" onclick="selectOccasion('Birthday')">🎂 Birthday</div>
+    <div class="type-card" onclick="selectOccasion('Romantic')">💘 Romantic</div>
+    <div class="type-card" onclick="selectOccasion('Graduation')">🎓 Graduation</div>
+    <div class="type-card" onclick="selectOccasion('Celebration')">🎉 Celebration</div>
+  </div> -->
+</section>
+
+<!-- CATEGORY -->
+<br><br>
+<section class="section">
+  <h3>Choose Surprise Type</h3>
+
+  <div class="type-grid">
+    <br><br>
+    <div class="type-card" onclick="goTo('money.html')">
+      💸 Money Bouquet
+      <small>Say it with cash</small>
+    </div>
+    <br><br>
+    <div class="type-card" onclick="goTo('balloon.html')">
+      🎈 Hot Air Balloon
+      <small>A floating surprise</small>
+    </div>
+    <br><br>
+    <div class="type-card" onclick="goTo('flowers.html')">
+      💐 Flower Bouquet
+      <small>Classic and timeless</small>
+    </div>
+    <br><br>
+    <div class="type-card" onclick="goTo('giftbox.html')">
+      🎁 Gift Box
+      <small>Fully customizable</small>
+    </div>
+    <br><br>
+    <div class="type-card" onclick="goTo('cards.html')">
+      💌 Cards
+      <small>Add a message</small>
+    </div>
+
+  </div>
+</section>
+<br><br> <br><br> <br><br>
+<!-- MESSAGE 
+<br><br>
+<section class="section">
+  <h3>Message for Recipient</h3>
+  <textarea id="message" placeholder="Type your message here..."></textarea>
+</section>-->
+
+<!-- DELIVERY 
+<br><br>
+<section class="section">
+  <h3>Delivery Date</h3>
+  <input type="date" id="date">
+</section>-->
+
+<!-- SAVE 
+<br><br>
+<section class="section preview-box">
+  <button class="add-btn" onclick="saveExtras()">Continue</button>
+</section>-->
+
+<script src="surprise.js"></script>
+</body>
+</html>
